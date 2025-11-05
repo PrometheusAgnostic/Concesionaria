@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - APP_CONCESIONARIA</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/APP_CONCESIONARIA.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Barra lateral izquierda de modulos -->
+        <nav id="sidebar">
+            <div class="sidebar-header">
+                <h3>CONCESIONARIA</h3>
+            </div>
+
+            <ul class="list-unstyled components">
+                <li>
+                    <a asp-area="" asp-controller="Home" asp-action="Index">
+                        <i></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Cliente" asp-action="Index">
+                        <i></i> Clientes
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Auto" asp-action="Index">
+                        <i></i> Autos
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Venta" asp-action="Index">
+                        <i></i> Ventas
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Categoria" asp-action="Index">
+                        <i></i> Categorías
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="DetalleVenta" asp-action="Index">
+                        <i></i> Detalles de Venta
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Empleado" asp-action="Index">
+                        <i></i> Empleados
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="MetodoPago" asp-action="Index">
+                        <i></i> Métodos de Pago
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="MovimientoStock" asp-action="Index">
+                        <i></i> Movimientos en Stock
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Stock" asp-action="Index">
+                        <i></i> Stock
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Sucursal" asp-action="Index">
+                        <i></i> Sucursales
+                    </a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Home" asp-action="Privacy">
+                        <i></i> Privacy
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Contenido -->
+        <div id="content">
+            <nav class="top-navbar d-flex justify-content-between align-items-center">
+                <button type="button" class="btn btn-outline-secondary d-md-none" data-bs-toggle="collapse" data-bs-target="#sidebar">
+                    <span></span>
+                </button>
+                <h4>@ViewData["Title"]</h4>
+                <div></div>
+            </nav>
+
+            <div class="main-content">
+                <div class="content-card">
+                    @RenderBody()
+                </div>
+            </div>
+
+            <footer class="border-top">
+                <div class="container">
+                    &copy; 2025 - APP_CONCESIONARIA - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

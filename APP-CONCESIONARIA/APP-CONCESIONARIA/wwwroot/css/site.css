@@ -1,0 +1,163 @@
+:root {
+    --sidebar-bg: #2c3e50; /* azul oscuro para el fondo del sidebar */
+    --sidebar-hover: #1a252f; /* azul ms oscuro para efectos hover */
+    --accent-color: #3498db; /* azzul claro para acentos y resaltados */
+    --text-light: #ecf0f1; /* color de texto claro para contrastar con fondos oscuros */
+}
+
+
+body {
+    overflow-x: hidden; /* Evitar/Ocultar scroll horizontal no deseado */
+}
+
+
+/*   CONTENEDOR PRINCIPAL */
+.wrapper {
+    display: flex; /* activa flexbox para layout de dos columnas */
+    width: 100%; /* Ocupa todo el ancho disponible */
+    min-height: 100vh; /* altura min del viewport completo */
+}
+
+/*  SIDEBAR - Barra lateral izquierda de nav  */
+#sidebar {
+    min-width: 260px; /* Ancho mnimo de la barra lateral */
+    max-width: 260px; /* Ancho mximo (fijo) de la barra lateral */
+    background: linear-gradient(180deg, var(--sidebar-bg) 0%, #34495e 100%); /* degradado vertical */
+    color: var(--text-light); /* Color de texto claro */
+    transition: all 0.3s; /* Transicion suave para animaciones */
+    position: fixed; /* Posición fija en la pantalla */
+    top: 0; /* Alineado al top */
+    left: 0; /* Alineado a la izquierda */
+    height: 100vh; /* Altura completa del viewport */
+    z-index: 999; /* Capa superior para estar sobre otros elementos */
+    overflow-y: auto; /* Scroll vertical si el contenido excede la altura */
+}
+
+    /* Estilos para la barra de scroll del sidebar */
+    #sidebar::-webkit-scrollbar {
+        width: 6px; /* Ancho delgado de la scrollbar */
+    }
+
+    #sidebar::-webkit-scrollbar-track {
+        background: #34495e; /* Color de fondo del track de la scrollbar */
+    }
+
+    #sidebar::-webkit-scrollbar-thumb {
+        background: var(--accent-color); /* Color de la parte que se arrastra */
+        border-radius: 3px; /* Bordes redondeados */
+    }
+
+    /* Header del sidebar - Área del ttulo/logo */
+    #sidebar .sidebar-header {
+        padding: 20px; /* Espaciado interno */
+        background: var(--sidebar-hover); /* Fondo ms oscuro */
+        border-bottom: 2px solid var(--accent-color); /* Lnea separadora azul */
+    }
+
+        #sidebar .sidebar-header h3 {
+            color: var(--text-light); /* Color de texto claro */
+            font-size: 1.3rem; /* Tamaño de fuente del título */
+            font-weight: 700; /* Negrita */
+            margin: 0; /* Sin margenes */
+        }
+
+    /* Lista de componentes/mdulos del sidebar */
+    #sidebar ul.components {
+        padding: 15px 0; /* Espaciado vertical superior e inferior */
+    }
+
+    /* Items individuales del menu */
+    #sidebar ul li {
+        border-left: 3px solid transparent; /* Borde izquierdo transparente por defecto */
+    }
+
+        /* Enlaces del menu */
+        #sidebar ul li a {
+            padding: 14px 20px; /* Espaciado interno del enlace */
+            font-size: 0.95rem; /* Tamaño de fuente */
+            display: flex; /* Flexbox para alinear icono y texto */
+            align-items: center; /* Alineacin vertical centrada */
+            color: var(--text-light); /* Color de texto */
+            text-decoration: none; /* Sin subrayado */
+            transition: all 0.3s; /* Transicin suave para efectos hover */
+        }
+
+            /* Efecto hover en los enlaces del menu */
+            #sidebar ul li a:hover {
+                background: var(--sidebar-hover); /* Fondo oscuro al pasar el mouse */
+                border-left: 3px solid var(--accent-color); /* Borde azul visible */
+                padding-left: 25px; /* Desplazamiento hacia la derecha */
+                color: #fff; /* Color de texto blanco puro */
+            }
+
+            /* Estilo para el enlace activo (pagina actual) */
+            #sidebar ul li.active > a,
+            #sidebar ul li a.active {
+                background: var(--sidebar-hover); /* Fondo oscuro */
+                border-left: 3px solid var(--accent-color); /* Borde azul indicador */
+                font-weight: 600; /* Texto semi-negrita */
+            }
+
+            /* Iconos dentro de los enlaces */
+            #sidebar ul li a i {
+                margin-right: 10px; /* Espacio entre icono y texto */
+                font-size: 1.1rem; /* Tamaño del icono */
+                width: 20px; /* Ancho fijo para alineacin */
+            }
+
+/* CONTENIDO PRINCIPAL */
+#content {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    min-height: 100vh; /* Altura mínima del viewport */
+    transition: all 0.3s; /* Transición suave para animaciones */
+    margin-left: 260px; /* Margen izquierdo igual al ancho del sidebar */
+    display: flex; /* Flexbox para organizar contenido verticalmente */
+    flex-direction: column; /* Dirección de columna (vertical) */
+}
+
+/* Barra de navegacin superior */
+.top-navbar {
+    background: #fff; /* Fondo blanco */
+    padding: 15px 30px; /* Espaciado interno */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08); /* Sombra sutil */
+    position: sticky; /* Se mantiene visible al hacer scroll */
+    top: 0; /* Pegado al top */
+    z-index: 998; /* Capa alta pero debajo del sidebar */
+}
+
+    .top-navbar h4 {
+        margin: 0; /* Sin margenes */
+        color: var(--sidebar-bg); /* Color azul oscuro */
+        font-weight: 600; /* semi-negrita */
+    }
+
+/* area del contenido principal */
+.main-content {
+    flex: 1; /* Toma todo el espacio disponible */
+    padding: 30px; /* Espaciado interno */
+    background: #f8f9fa; /* Fondo gris claro */
+}
+
+/* Tarjeta que contiene el contenido */
+.content-card {
+    background: #fff; /* Fondo blanco */
+    border-radius: 8px; /* Bordes redondeados */
+    padding: 25px; /* Espaciado interno */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* Sombra suave */
+}
+
+/* FOOTER */
+footer {
+    background: #fff; /* Fondo blanco */
+    padding: 20px 30px; /* Espaciado interno */
+    text-align: center; /* Texto centrado */
+    color: #7f8c8d; /* Color gris para el texto */
+    border-top: 1px solid #e0e0e0; /* lin superior separadora */
+    margin-top: auto; /* Se empuja al fondo automcamente */
+}
+
+    footer a {
+        color: var(--accent-color); /* Color azul para enlaces */
+        text-decoration: none; /* Sin subrayado */
+    }
+
