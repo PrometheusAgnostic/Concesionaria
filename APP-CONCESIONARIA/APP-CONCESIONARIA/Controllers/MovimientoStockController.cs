@@ -9,6 +9,7 @@ namespace APP_CONCESIONARIA.Controllers
 {
     public class MovimientoStockController : Controller
     {
+        //haciendo cambioooos
         private readonly ApplicationContextDB _context;
 
         public MovimientoStockController(ApplicationContextDB context)
