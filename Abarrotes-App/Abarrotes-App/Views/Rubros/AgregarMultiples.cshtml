@@ -1,0 +1,43 @@
+﻿@model Abarrotes_App.Models.RubroTienda
+@{
+    ViewData["Title"] = "Agregar Multiples Rubros";
+}
+
+<form method="post" asp-action="AgregarMultiples">
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+
+    @for (int i = 0; i <= 2; i++)
+    {
+        <div class="row mt-2">
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="NombreRubro"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="NombreRubro" class="form-control" />
+                    <span asp-validation-for="NombreRubro" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="DetalleRubro"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="DetalleRubro" class="form-control" />
+                    <span asp-validation-for="DetalleRubro" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+    }
+    <div class="row mb-3">
+        <div class="row mt-5">
+            <div class="col-4">
+                <button type="submit" class="btn btn-primary text-white">Crear Rubros</button> &nbsp;
+            </div>
+        </div>
+    </div>
+
+</form>

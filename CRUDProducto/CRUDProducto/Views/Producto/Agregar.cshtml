@@ -1,0 +1,52 @@
+﻿@model CRUDProducto.Models.Producto
+@{
+    ViewData["Title"] = "Crear Nuevo Producto";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container">
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3>Crear Nuevo Producto</h3>
+        </div>
+    </div>
+    <div class="row mt-5">
+        <form method="post" asp-action="Agregar">
+            <div asp-validation-summary="ModelOnly" class="text-danger">  </div>
+            <div class="row mt-3">
+                <div class="col-10">
+                    <label asp-for="Nombre" class="form-label"></label>
+                    <input asp-for="Nombre" class="form-control" />
+                    <span asp-validation-for="Nombre" class="text-danger"> </span>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-10">
+                    <label asp-for="Precio" class="form-label"></label>
+                    <input asp-for="Precio" class="form-control" />
+                    <span asp-validation-for="Precio" class="text-danger"> </span>
+                    </div>
+                <div class="row mt-3">
+                    <div class="col-10">
+                        <label asp-for="Existencia" class="form-label"></label>
+                        <input asp-for="Existencia" class="form-control" />
+                        <span asp-validation-for="Existencia" class="text-danger"> </span>
+                    </div>
+            <div class="row mt-3">
+                <div class="col-10">
+                    <label asp-for="Descripcion" class="form-label"></label>
+                    <input asp-for="Descripcion" class="form-control" />
+                    <span asp-validation-for="Descripcion" class="text-danger"> </span>
+                </div>
+            </div>
+           
+            </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-4">
+                    <button type="submit" class="btn btn-primary text-white">Crear</button> &nbsp;
+                    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

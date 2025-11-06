@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\migrations\\20250901230850_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\migrations\\20250901230850_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\datos\\applicationcontextdbtienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\datos\\applicationcontextdbtienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\data\\applicationcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\data\\applicationcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\migrations\\applicationcontextdbtiendamodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\migrations\\applicationcontextdbtiendamodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\migrations\\20250901230601_migracion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\migrations\\20250901230601_migracion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actingenieriainversa\\actingenieriainversa\\migrations\\20250908015211_agregartienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3D54BD4-3DFE-4B87-A28C-33165B8EC90A}|ACTIngenieriaInversa\\ACTIngenieriaInversa.csproj|solutionrelative:actingenieriainversa\\migrations\\20250908015211_agregartienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250901230850_migra1.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250901230850_migra1.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Migrations\\20250901230850_migra1.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250901230850_migra1.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Migrations\\20250901230850_migra1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T23:08:51.082Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "xboqyddx.sql ",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\obj\\Debug\\net8.0\\xboqyddx.sql",
+              "ToolTip": "xboqyddx.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-08T01:52:46.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250908015211_agregarTienda.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250908015211_agregarTienda.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Migrations\\20250908015211_agregarTienda.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250908015211_agregarTienda.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Migrations\\20250908015211_agregarTienda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T01:52:12.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\appsettings.json",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\appsettings.json",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\appsettings.json",
+              "RelativeToolTip": "ACTIngenieriaInversa\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T22:33:21.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Models\\Categoria.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T23:05:27.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationContextDBTienda.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Datos\\ApplicationContextDBTienda.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Datos\\ApplicationContextDBTienda.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Datos\\ApplicationContextDBTienda.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Datos\\ApplicationContextDBTienda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T22:39:38.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationContextDB.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Data\\ApplicationContextDB.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Data\\ApplicationContextDB.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Data\\ApplicationContextDB.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Data\\ApplicationContextDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T01:47:31.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Program.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Program.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Program.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T22:42:59.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250901230601_migracion1.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250901230601_migracion1.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Migrations\\20250901230601_migracion1.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\20250901230601_migracion1.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Migrations\\20250901230601_migracion1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T23:06:01.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationContextDBTiendaModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\ApplicationContextDBTiendaModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\Migrations\\ApplicationContextDBTiendaModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\Migrations\\ApplicationContextDBTiendaModelSnapshot.cs",
+              "RelativeToolTip": "ACTIngenieriaInversa\\Migrations\\ApplicationContextDBTiendaModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T23:03:01.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "4pg24eql.sql",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql",
+              "RelativeDocumentMoniker": "ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\ACTIngenieriaInversa\\ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql",
+              "RelativeToolTip": "ACTIngenieriaInversa\\obj\\Debug\\net8.0\\4pg24eql.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-01T22:59:21.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

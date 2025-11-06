@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\biblioteca\\biblioteca\\migrations\\20250826032157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD64B5F-29EE-4D2B-83B9-8E968637C21E}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\migrations\\20250826032157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250901044557_InitialCreate2.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs",
+              "RelativeToolTip": "Biblioteca\\Migrations\\20250901044557_InitialCreate2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:45:57.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Libro.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Models\\Libro.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Libro.cs",
+              "RelativeToolTip": "Biblioteca\\Models\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:43:16.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Autor.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Models\\Autor.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Autor.cs",
+              "RelativeToolTip": "Biblioteca\\Models\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:42:45.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Models\\Categoria.cs",
+              "RelativeToolTip": "Biblioteca\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:47:01.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Program.cs",
+              "RelativeToolTip": "Biblioteca\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T06:05:24.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Biblioteca\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T05:44:49.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\appsettings.json",
+              "RelativeDocumentMoniker": "Biblioteca\\appsettings.json",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\appsettings.json",
+              "RelativeToolTip": "Biblioteca\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T03:12:54.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250826032157_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Migrations\\20250826032157_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Migrations\\20250826032157_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Biblioteca\\Biblioteca\\Migrations\\20250826032157_InitialCreate.cs",
+              "RelativeToolTip": "Biblioteca\\Migrations\\20250826032157_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBQwBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:21:57.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

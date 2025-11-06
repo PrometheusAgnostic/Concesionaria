@@ -1,0 +1,13 @@
+bin/
+obj/
+*.user
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+.vs/
+*.db
+*.json.lock
+*/wwwroot/lib/
+

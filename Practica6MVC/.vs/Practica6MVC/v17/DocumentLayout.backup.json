@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica6mvc\\practica6mvc\\views\\categoria\\agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|solutionrelative:practica6mvc\\views\\categoria\\agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica6mvc\\practica6mvc\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|solutionrelative:practica6mvc\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica6mvc\\practica6mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|solutionrelative:practica6mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica6mvc\\practica6mvc\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|solutionrelative:practica6mvc\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica6mvc\\practica6mvc\\views\\categoria\\agregarmultiples.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EE51F22-750E-4338-B19B-20D935457E18}|Practica6MVC\\Practica6MVC.csproj|solutionrelative:practica6mvc\\views\\categoria\\agregarmultiples.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Practica6MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Practica6MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T06:23:05.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Agregar.cshtml",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\Agregar.cshtml",
+              "RelativeDocumentMoniker": "Practica6MVC\\Views\\Categoria\\Agregar.cshtml",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\Agregar.cshtml",
+              "RelativeToolTip": "Practica6MVC\\Views\\Categoria\\Agregar.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:15:45.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\Index.cshtml",
+              "RelativeDocumentMoniker": "Practica6MVC\\Views\\Categoria\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\Index.cshtml",
+              "RelativeToolTip": "Practica6MVC\\Views\\Categoria\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:15:40.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AgregarMultiples.cshtml",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\AgregarMultiples.cshtml",
+              "RelativeDocumentMoniker": "Practica6MVC\\Views\\Categoria\\AgregarMultiples.cshtml",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Views\\Categoria\\AgregarMultiples.cshtml",
+              "RelativeToolTip": "Practica6MVC\\Views\\Categoria\\AgregarMultiples.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:14:54.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "Practica6MVC\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica6MVC\\Practica6MVC\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "Practica6MVC\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:12:44.61Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

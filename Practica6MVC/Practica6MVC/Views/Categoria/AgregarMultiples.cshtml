@@ -1,0 +1,47 @@
+﻿@model Practica6MVC.Models.Categoria
+@{
+    ViewData["Title"] = "Agregar Multiples Categorias";
+}
+
+<form method="post" asp-action="AgregarMultiples">
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+
+    @for (int i = 0; i <= 2; i++)
+    {
+        <div class="row mt-2">
+            @* aqui adentro crear dos div que contengan una etiqueta y un input para nombre categoria y otro para descripcion,
+     donde la proporcion sea etiqueta(4) y el input(8) anadido al div del button que tomara la opcion de la
+     API de AgregarMultiples*@
+
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="NombreCategoria"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="NombreCategoria" class="form-control" />
+                    <span asp-validation-for="NombreCategoria" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="DescripcionCategoria"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="DescripcionCategoria" class="form-control" />
+                    <span asp-validation-for="DescripcionCategoria" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+    }
+    <div class="row mb-3">
+        <div class="row mt-5">
+            <div class="col-4">
+                <button type="submit" class="btn btn-primary text-white">Crear Categorias</button> &nbsp;
+            </div>
+        </div>
+        </div>
+
+</form>

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actividad4mvc\\actividad4mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|solutionrelative:actividad4mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actividad4mvc\\actividad4mvc\\datos\\applicationcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|solutionrelative:actividad4mvc\\datos\\applicationcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\actividad4mvc\\actividad4mvc\\models\\clientes_regionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E72D336-074F-4FB7-97FA-7A85E4946AAE}|Actividad4MVC\\Actividad4MVC.csproj|solutionrelative:actividad4mvc\\models\\clientes_regionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dhari\\Downloads\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationContextDB.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\Datos\\ApplicationContextDB.cs",
+              "RelativeDocumentMoniker": "Actividad4MVC\\Datos\\ApplicationContextDB.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\Datos\\ApplicationContextDB.cs*",
+              "RelativeToolTip": "Actividad4MVC\\Datos\\ApplicationContextDB.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T22:42:21.34Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "Actividad4MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\appsettings.json",
+              "RelativeToolTip": "Actividad4MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T02:00:41.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zlky2mmf.sql",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql",
+              "RelativeDocumentMoniker": "Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql",
+              "RelativeToolTip": "Actividad4MVC\\obj\\Debug\\net8.0\\zlky2mmf.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-08T01:31:53.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Clientes_Regionales.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\Models\\Clientes_Regionales.cs",
+              "RelativeDocumentMoniker": "Actividad4MVC\\Models\\Clientes_Regionales.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Actividad4MVC\\Actividad4MVC\\Models\\Clientes_Regionales.cs",
+              "RelativeToolTip": "Actividad4MVC\\Models\\Clientes_Regionales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:28:49.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "..\\..\\SQLQuery2.sql",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\SQLQuery2.sql",
+              "RelativeToolTip": "..\\..\\SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-01T02:26:04.05Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

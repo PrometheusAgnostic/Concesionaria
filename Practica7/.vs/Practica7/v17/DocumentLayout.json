@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\migrations\\20250922045948_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\migrations\\20250922045948_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|c:\\users\\dhari\\downloads\\programacionavanzada\\practica7\\practica7\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{79BA8693-64FC-423A-A94F-A3891EBBF10A}|Practica7\\Practica7.csproj|solutionrelative:practica7\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Stock.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Stock.cs",
+              "RelativeDocumentMoniker": "Practica7\\Models\\Stock.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Stock.cs",
+              "RelativeToolTip": "Practica7\\Models\\Stock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T01:48:22.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Practica7\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Producto.cs",
+              "RelativeToolTip": "Practica7\\Models\\Producto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:41:51.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Practica7\\Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Proveedor.cs",
+              "RelativeToolTip": "Practica7\\Models\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:40:02.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Practica7\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Practica7\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:34:45.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250922045948_m1.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Migrations\\20250922045948_m1.cs",
+              "RelativeDocumentMoniker": "Practica7\\Migrations\\20250922045948_m1.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Migrations\\20250922045948_m1.cs",
+              "RelativeToolTip": "Practica7\\Migrations\\20250922045948_m1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:59:48.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "Practica7\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Models\\Categoria.cs",
+              "RelativeToolTip": "Practica7\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:38:24.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Program.cs",
+              "RelativeDocumentMoniker": "Practica7\\Program.cs",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\Program.cs",
+              "RelativeToolTip": "Practica7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:35:14.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\appsettings.json",
+              "RelativeDocumentMoniker": "Practica7\\appsettings.json",
+              "ToolTip": "C:\\Users\\dhari\\Downloads\\ProgramacionAvanzada\\Practica7\\Practica7\\appsettings.json",
+              "RelativeToolTip": "Practica7\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T04:31:44.212Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

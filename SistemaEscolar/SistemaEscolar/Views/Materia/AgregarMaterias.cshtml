@@ -1,0 +1,37 @@
+﻿@model SistemaEscolar.Models.Materia
+@{
+    ViewData["Title"] = "Agregar Multiples Materias";
+}
+<form method="post" asp-action="AgregarMaterias">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    @for (int i = 0; i <= 2; i++)
+    {
+        <div class="row mt-2">
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="Nombre"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Nombre" class="form-control" />
+                    <span asp-validation-for="Nombre" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-4">
+                    <label asp-for="Creditos"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Creditos" class="form-control" type="number" />
+                    <span asp-validation-for="Creditos" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    }
+    <div class="row mb-3">
+        <div class="row mt-5">
+            <div class="col-4">
+                <button type="submit" class="btn btn-primary text-white">Agregar Materias</button> &nbsp;
+            </div>
+        </div>
+    </div>
+</form>

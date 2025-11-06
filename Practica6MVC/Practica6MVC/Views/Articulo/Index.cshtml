@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Practica6MVC.Models.Articulo>
+
+@{
+    ViewData["Title"] = "Articulos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div>
+    @if (Model.Count() > 0)
+    {
+        <h2>Articulos</h2>
+        <table class="table table-striped border">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Descripcion</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Fecha Alta</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var articulo in Model)
+                {
+                    <tr>
+                        <td>@articulo.NombreArticulo</td>
+                        <td>@articulo.DescripcionArticulo</td>
+                        <td>@articulo.PrecioArticulo</td>
+                        <td>@articulo.CantidadInventario</td>
+                        <td>@articulo.FechaIngreso.ToString("dd/MM/yyyy")</td>
+                        <td>
+                            <a class="btn btn-primary text-white" asp-action="Editar" asp-route-id="@articulo.ArticuloId">Editar</a>
+                            <a class="btn btn-danger text-white" asp-action="Eliminar" asp-route-id="@articulo.ArticuloId">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No hay elementos en articulos</p>
+    }
+</div>
